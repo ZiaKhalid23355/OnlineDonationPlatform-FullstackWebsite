@@ -2,7 +2,7 @@
 
 A full-stack MERN web app for giving to charitable causes. Donors browse 15 causes, give in under a minute (as a guest or with an account) and watch each cause's photo fill with colour as it gets closer to its goal. Admins manage causes, donations and contact messages. Every total on the site is calculated from real donation records.
 
-**Live demo:** LIVE_URL (one-click demo accounts for a donor and an admin; no sign-up needed)
+**Live demo:** https://zia-donation-platform.vercel.app (one-click demo accounts for a donor and an admin; no sign-up needed)
 
 ![Home page: cause photos fill with colour up to their funding level](docs/screenshots/home.webp)
 
