@@ -1,0 +1,31 @@
+.page { display: grid; gap: clamp(3.5rem, 7vw, 6rem); padding-top: clamp(2.5rem, 6vw, 4.5rem); }
+.head { display: grid; gap: 1.25rem; max-width: 48rem; }
+.head h1 { font-size: var(--step-6); font-stretch: 78%; }
+.lede { font-size: var(--step-2); color: var(--ink-soft); }
+
+.split { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(2rem, 5vw, 4rem); align-items: center; }
+.photo { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: var(--radius-photo); }
+.points { display: grid; gap: 2rem; }
+.points section { display: grid; gap: 0.5rem; }
+.points h2 { font-size: var(--step-3); }
+
+.video { display: grid; gap: 1.25rem; }
+.video h2 { font-size: var(--step-4); }
+.video video { width: 100%; aspect-ratio: 16 / 9; border-radius: var(--radius-photo); background: var(--ink); }
+
+.project {
+  display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); gap: clamp(2rem, 5vw, 4rem);
+  padding: clamp(1.5rem, 4vw, 3rem); border: 2px solid var(--ink); border-radius: var(--radius-panel);
+}
+.projectIntro { display: grid; gap: 1.25rem; align-content: start; }
+.links { display: flex; flex-wrap: wrap; gap: 0.75rem; }
+.stack { display: grid; margin: 0; }
+.stack div { display: grid; grid-template-columns: 7rem 1fr; gap: 1rem; padding-block: 0.75rem; border-bottom: 1px solid var(--line); }
+.stack div:first-child { padding-top: 0; }
+.stack dt { font-weight: 700; }
+.stack dd { margin: 0; color: var(--ink-soft); font-size: var(--step-0); }
+
+@media (max-width: 52rem) {
+  .split, .project { grid-template-columns: 1fr; }
+  .stack div { grid-template-columns: 1fr; gap: 0.15rem; }
+}

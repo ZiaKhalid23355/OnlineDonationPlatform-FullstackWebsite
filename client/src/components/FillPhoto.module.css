@@ -1,0 +1,48 @@
+@property --p {
+  syntax: "<number>";
+  inherits: true;
+  initial-value: 0;
+}
+
+.photo {
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: var(--ratio, 4 / 5);
+  border-radius: var(--radius-photo);
+  background: var(--mist);
+  isolation: isolate;
+}
+
+.base,
+.colour {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.base { filter: grayscale(1) contrast(0.9) brightness(1.1); }
+
+.colour { clip-path: inset(calc(100% - var(--p) * 1%) 0 0 0); }
+
+.line {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: calc(var(--p) * 1%);
+  height: 3px;
+  background: var(--marigold);
+  box-shadow: 0 0 0 1px rgb(30 27 58 / 0.15);
+}
+
+/* One orchestrated moment: the colour rises to its level on first view */
+.animate { animation: rise 1.6s cubic-bezier(0.22, 0.8, 0.3, 1) both; }
+.animate:nth-child(2) { animation-delay: 90ms; }
+.animate:nth-child(3) { animation-delay: 180ms; }
+.animate:nth-child(4) { animation-delay: 270ms; }
+.animate:nth-child(5) { animation-delay: 360ms; }
+
+@keyframes rise {
+  from { --p: 0; }
+}

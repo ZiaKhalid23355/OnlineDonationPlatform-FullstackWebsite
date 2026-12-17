@@ -1,0 +1,22 @@
+.panel {
+  display: grid; gap: 1.25rem;
+  padding: clamp(1.25rem, 3vw, 1.75rem);
+  border: 2px solid var(--ink); border-radius: var(--radius-panel);
+  background: var(--paper);
+}
+.title { font-size: var(--step-3); }
+.amounts { display: grid; gap: 0.75rem; margin: 0; padding: 0; border: 0; }
+.amounts legend { margin-bottom: 0.6rem; padding: 0; font-weight: 700; font-size: var(--step-0); }
+.presets { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0.5rem; }
+.preset { position: relative; }
+.preset input { position: absolute; opacity: 0; inset: 0; cursor: pointer; }
+.preset span {
+  display: grid; place-items: center; min-height: 3rem;
+  border: 1.5px solid var(--line); border-radius: var(--radius-field);
+  font-family: var(--font-display); font-weight: 700; font-stretch: 88%; font-size: var(--step-1);
+}
+.preset:hover span { border-color: var(--ink); }
+.preset input:checked + span { background: var(--marigold); border-color: var(--marigold); }
+.preset input:focus-visible + span { outline: 3px solid var(--ink); outline-offset: 2px; }
+.submit { width: 100%; min-height: 3.5rem; font-size: var(--step-2); }
+.note { font-size: var(--step--1); color: var(--ink-soft); }

@@ -1,0 +1,64 @@
+.page { display: grid; gap: 2rem; padding-top: clamp(2rem, 5vw, 3rem); }
+.head { display: grid; gap: 1.5rem; }
+.head h1 { font-size: var(--step-5); font-stretch: 80%; }
+.tabs { display: flex; gap: 0.25rem; flex-wrap: wrap; border-bottom: 1px solid var(--line); }
+.tab { padding: 0.6rem 1rem; font-weight: 700; text-decoration: none; border-radius: 8px 8px 0 0; }
+.tab:hover { background: var(--mist); }
+.tab:global(.active) { box-shadow: inset 0 -3px 0 var(--marigold); }
+
+.section { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1.75rem; }
+.overviewGrid { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); gap: clamp(2rem, 4vw, 3rem); }
+.block { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1rem; align-content: start; min-width: 0; }
+.block h2 { font-size: var(--step-3); }
+.blockHead { display: flex; justify-content: space-between; align-items: center; gap: 1rem; flex-wrap: wrap; }
+.blockHead a { font-weight: 700; font-size: var(--step-0); }
+
+.feed { margin: 0; padding: 0; list-style: none; }
+.feed li { display: grid; grid-template-columns: 4.5rem 1fr auto; gap: 0.75rem; padding-block: 0.6rem; border-bottom: 1px solid var(--line); font-size: var(--step-0); }
+
+.strong { font-weight: 700; }
+.strong a { text-decoration: none; }
+.strong a:hover { text-decoration: underline; text-decoration-color: var(--marigold); }
+.sub { display: block; color: var(--ink-soft); font-size: var(--step--1); }
+.mono { font-size: var(--step--1); letter-spacing: 0.04em; }
+.num { text-align: right; font-weight: 700; }
+
+.tableWrap { overflow-x: auto; }
+.refreshing { opacity: 0.6; }
+.table { width: 100%; font-variant-numeric: tabular-nums; border-collapse: collapse; font-size: var(--step-0); }
+.table th { text-align: left; font-size: var(--step--1); color: var(--ink-soft); font-weight: 700; padding: 0.5rem; border-bottom: 2px solid var(--ink); }
+.table th.num { text-align: right; }
+.table td { padding: 0.65rem 0.5rem; border-bottom: 1px solid var(--line); vertical-align: top; }
+.pager { display: flex; align-items: center; gap: 1rem; }
+
+.causeList { margin: 0; padding: 0; list-style: none; border-top: 1px solid var(--line); }
+.causeList li { display: grid; grid-template-columns: 4.5rem minmax(10rem, 1.2fr) minmax(12rem, 1fr) auto; gap: 1.25rem; align-items: center; padding-block: 0.85rem; border-bottom: 1px solid var(--line); }
+.archived { opacity: 0.6; }
+.thumb { width: 4.5rem; aspect-ratio: 1; object-fit: cover; border-radius: var(--radius-photo); }
+.causeInfo { display: grid; gap: 0.1rem; }
+.rowActions { display: flex; gap: 0.4rem; align-items: center; justify-content: flex-end; flex-wrap: wrap; }
+.confirmText { font-weight: 700; font-size: var(--step-0); }
+
+.messages { display: grid; gap: 1rem; margin: 0; padding: 0; list-style: none; }
+.messages li { display: grid; gap: 0.6rem; justify-items: start; padding: 1.25rem; border: 1.5px solid var(--line); border-radius: var(--radius-panel); }
+.messages .unread { border-color: var(--ink); box-shadow: inset 4px 0 0 var(--marigold); }
+.messageHead { display: flex; justify-content: space-between; gap: 1rem; width: 100%; align-items: baseline; }
+.messageHead h2 { font-size: var(--step-2); }
+
+.dialog { width: min(40rem, calc(100% - 2rem)); max-height: calc(100dvh - 2rem); padding: 0; border: 0; border-radius: var(--radius-panel); color: var(--ink); }
+.dialog::backdrop { background: rgb(30 27 58 / 0.55); }
+.editor { display: grid; gap: 1.1rem; padding: clamp(1.25rem, 4vw, 2rem); }
+.editorHead { display: flex; justify-content: space-between; align-items: center; gap: 1rem; }
+.editorHead h2 { font-size: var(--step-3); }
+.twoCol { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+.checks { display: grid; gap: 0.6rem; }
+.editorActions { display: flex; gap: 0.75rem; flex-wrap: wrap; }
+
+@media (max-width: 60rem) {
+  .overviewGrid { grid-template-columns: 1fr; }
+  .causeList li { grid-template-columns: 3.5rem 1fr; }
+  .thumb { width: 3.5rem; }
+  .causeProgress, .rowActions { grid-column: 2; }
+  .rowActions { justify-content: flex-start; }
+}
+@media (max-width: 30rem) { .twoCol { grid-template-columns: 1fr; } }

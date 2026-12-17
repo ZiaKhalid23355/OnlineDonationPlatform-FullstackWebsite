@@ -1,0 +1,10 @@
+.tile { position: relative; display: grid; gap: 1rem; align-content: start; }
+.body { display: grid; gap: 0.5rem; }
+.category { font-size: var(--step--1); font-weight: 700; color: var(--ink-soft); }
+.link { text-decoration: none; }
+/* The whole tile is clickable through the title link */
+.link::after { content: ""; position: absolute; inset: 0; }
+.tile:hover .link { text-decoration: underline; text-decoration-color: var(--marigold); }
+.link:focus-visible { outline: none; }
+.tile:has(.link:focus-visible) { outline: 3px solid var(--ink); outline-offset: 6px; border-radius: 6px; }
+.summary { color: var(--ink-soft); font-size: var(--step-0); }

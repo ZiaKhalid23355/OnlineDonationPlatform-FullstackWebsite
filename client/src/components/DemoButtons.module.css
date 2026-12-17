@@ -1,0 +1,3 @@
+.demo { display: grid; gap: 0.5rem; padding: 1.25rem; border-radius: var(--radius-panel); background: var(--mist); }
+.title { font-family: var(--font-display); font-weight: 700; font-size: var(--step-2); font-stretch: 88%; }
+.buttons { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-top: 0.25rem; }

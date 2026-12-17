@@ -1,0 +1,12 @@
+.loading { display: grid; place-items: center; min-height: 16rem; }
+.dot {
+  width: 2.25rem; height: 2.25rem; border-radius: 50%;
+  background: linear-gradient(to top, var(--marigold) 50%, var(--mist) 50%);
+  background-size: 100% 200%;
+  animation: fill 1.2s ease-in-out infinite alternate;
+}
+@keyframes fill { from { background-position: 0 0; } to { background-position: 0 100%; } }
+.box {
+  display: grid; gap: 0.75rem; justify-items: start;
+  padding: 2rem; border: 1.5px dashed var(--line); border-radius: var(--radius-panel);
+}
